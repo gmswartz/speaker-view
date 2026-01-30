@@ -1,5 +1,5 @@
 PA 3: Do You See What I See?
-Author: Grace Swartz (2414391, gswartz@chapman.edu)
+Author: Grace Swartz
 Class: CPSC350-02
 Files: input.txt, main.cpp, MonoStack.h, README.txt, SpeakerView.h, SpeakerView.cpp
 Date Submitted: 10/10/24
